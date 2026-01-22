@@ -6,4 +6,4 @@ Since 2022, the frequency of "Frontiers in Numerical Relativity (FNR)" meetings 
 
 Links and information on FNR meetings can be found at:
 
- * [Wiki - Frontiers in Numerical Relativity (FNR)]
+ * [Wiki - Frontiers in Numerical Relativity (FNR)](https://github.com/computationalrelativity/FNR/wiki#frontiers-in-numerical-relativity-fnr)
